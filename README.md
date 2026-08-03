@@ -26,11 +26,6 @@
 7. run `php artisan migrate --seed` (note --seed will fill the database with dummy data)
 8.  your are good to go 😊
 
-## Usefull Commands
-
-- create controller with its related model + resourse functions <br/>
-    `cntrl UserController --model=User -r` for normal controller <br/>
-    `cntrl UserController --model=User --api` for normal api controller
 
 
 
