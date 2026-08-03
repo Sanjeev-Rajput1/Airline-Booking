@@ -32,13 +32,6 @@
     `cntrl UserController --model=User -r` for normal controller <br/>
     `cntrl UserController --model=User --api` for normal api controller
 
-## Laravel Artisan Command Shourtcut In Git Bash
 
-if u are using windows go to this path "C:\Program Files\Git\etc", in there open "bash.bashrc" file 
-copy content of this gist
-[abdulbasit-dev/bash.bashrc](https://gist.github.com/abdulbasit-dev/d13ff13fb4700995de97a4b88a626753)
-and put it into your "C:\Program Files\Git\etc\bash.bashrc" file 
-
-update.fix
 
 
